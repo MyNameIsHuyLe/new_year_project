@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <title>Happy New Year 2027</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <canvas id="fireworks"></canvas>
+
+    <!-- CẢNH CHÂM PHÁO -->
+    <section id="intro" class="scene active">
+
+        <div class="stars"></div>
+
+        <div class="intro-content">
+            <h1>HAPPY NEW YEAR</h1>
+            <p>2027</p>
+            <span class="hint" id="instruction">
+                Nhấn vào quả pháo để bắt đầu
+            </span>
+        </div>
+
+        <div id="fireworkArea">
+
+            <div id="pixelFirework" class="big-firework">
+
+                <div class="rocket-tip"></div>
+
+                <div class="rocket-body">
+                    <div class="rocket-stripe"></div>
+                    <div class="rocket-stripe"></div>
+                </div>
+
+                <div class="rocket-base"></div>
+
+                <div class="rocket-fin left"></div>
+                <div class="rocket-fin right"></div>
+
+            </div>
+
+            <div id="fuse">
+                <div id="burningFuse"></div>
+                <div id="fuseSpark"></div>
+            </div>
+
+        </div>
+
+        <!-- CÁNH TAY MINECRAFT POV -->
+        <div class="minecraft-arm" id="povArm">
+
+            <div class="mc-arm">
+                <div class="mc-arm-side"></div>
+                <div class="mc-arm-top"></div>
+                <div class="mc-arm-bottom"></div>
+                <div class="mc-arm-front"></div>
+            </div>
+
+            <div class="mc-hand">
+
+                <div class="mc-hand-front"></div>
+                <div class="mc-hand-side"></div>
+                <div class="mc-hand-top"></div>
+
+                <div class="mc-finger"></div>
+                <div class="mc-thumb"></div>
+
+            </div>
+
+            <div class="mc-match">
+                <div class="match-stick"></div>
+                <div class="match-head"></div>
+                <div class="match-flame"></div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CẢNH MỞ THƯ -->
+    <section id="letterScene" class="scene">
+
+        <div class="letter-background"></div>
+
+        <div class="letter-title">
+            <p>HAPPY NEW YEAR</p>
+            <h2>2027</h2>
+        </div>
+
+        <div class="envelope" id="envelope">
+
+            <div class="envelope-back"></div>
+
+            <div class="envelope-paper" id="envelopePaper">
+                <div class="paper-lines"></div>
+            </div>
+
+            <div class="envelope-front"></div>
+            <div class="envelope-flap"></div>
+
+        </div>
+
+
+        <!-- CÁNH TAY LẤY THƯ -->
+        <div class="minecraft-arm letter-minecraft-arm" id="letterPovArm">
+
+            <div class="mc-arm">
+                <div class="mc-arm-side"></div>
+                <div class="mc-arm-top"></div>
+                <div class="mc-arm-bottom"></div>
+                <div class="mc-arm-front"></div>
+            </div>
+
+            <div class="mc-hand">
+
+                <div class="mc-hand-front"></div>
+                <div class="mc-hand-side"></div>
+                <div class="mc-hand-top"></div>
+
+                <div class="mc-finger"></div>
+                <div class="mc-thumb"></div>
+
+            </div>
+
+        </div>
+
+
+        <!-- LÁ THƯ -->
+        <article class="letter" id="letter">
+
+            <div class="letter-paper">
+
+                <div class="letter-decoration">✦</div>
+
+                <h2>Gửi Phương,</h2>
+
+                <p id="letterText"></p>
+
+                <div class="signature">
+                    Chúc mừng năm mới 2027 ❤️
+                </div>
+
+            </div>
+
+        </article>
+
+    </section>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
